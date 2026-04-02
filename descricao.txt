@@ -3,3 +3,5 @@ Idade = 17
 Aniversário = 26 de setembro
 Altura = 5,479 pés
 Escolaridade = Ensino Fundamental (Fazendo o Ensino médio com previsão de acabar em 2026)
+
+Modificação pela nova-branch
